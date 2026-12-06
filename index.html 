@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Codomax Internship</title>
+</head>
+<body>
+
+    <h1>Linux, Security Tools & Reconnaissance</h1>
+
+    <h2>About Me</h2>
+    <p>Name: Sabrin Keshoor Fathima</p>
+    <p>Domain: Cybersecurity</p>
+    <p>Organization: Codomax Digital Solutions</p>
+
+    <h2>Module 02</h2>
+    <p>Internship Learning Project</p>
+
+    <h2>Topics Covered</h2>
+    <ul>
+        <li>Linux Fundamentals</li>
+        <li>Security Tools</li>
+        <li>Reconnaissance</li>
+        <li>Network Security Basics</li>
+    </ul>
+
+    <h2>Security Tools</h2>
+    <ul>
+        <li>Nmap</li>
+        <li>Wireshark</li>
+        <li>Burp Suite</li>
+        <li>OWASP ZAP</li>
+    </ul>
+
+    <h2>Learning Objectives</h2>
+    <p>Learn Linux fundamentals and understand basic cybersecurity tools.</p>
+    <p>Understand passive and active reconnaissance concepts.</p>
+
+    <h2>Internship Status</h2>
+    <p>Module 02 - Learning in Progress</p>
+
+</body>
+</html>
